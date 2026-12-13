@@ -99,10 +99,11 @@ func Warn(msg string, args ...any) {
 	}
 }
 
-func Error(msg string, args ...any) {
+func Error(msg string, args ...any) error {
 	if LoggingLevel >= ErrorLevel { // rouge
 		log.Printf(Rouge+"Error: "+msg+Reset+"\n", args...)
 	}
+	return fmt.Errorf(msg, args...)
 }
 
 func Panic(msg string, args ...any) {

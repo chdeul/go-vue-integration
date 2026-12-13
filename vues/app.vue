@@ -72,6 +72,8 @@
         }
     })
 
+    app.config.devtools = true
+
 // --------------------------
 
 //# sourceURL=http://localhost:8080/vues/app.vue
